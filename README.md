@@ -105,8 +105,8 @@
 | :--- | :--- |
 | **版本号** | `v3.0.0` |
 | **文件名** | `Sonde.exe` |
-| **文件大小** | `17.36 MB`（`18,203,254 bytes`） |
-| **SHA-256** | `f964a6d073d11bc991a4831c92bae1acfa2a7434811e68839c262919c3cc066e` |
+| **文件大小** | `17.48 MB`（`18,328,521 bytes`） |
+| **SHA-256** | `d6ff7aff50a14358dbe8dd6ef0b33eff91df55fb8156469766956f9a3239adcc` |
 | **远程更新清单** | `https://github.com/zhaoyan996rongjie-ship-it/Sonde/releases/latest/download/manifest.json` |
 
 在 PowerShell 中可使用以下命令核验下载文件的完整性：

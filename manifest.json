@@ -5,8 +5,8 @@
     "title":  "Sonde v3.0.0 · 精密硬件洞察中心正式版",
     "mandatory":  false,
     "download_url":  "https://github.com/zhaoyan996rongjie-ship-it/Sonde/releases/download/v3.0.0/Sonde.exe",
-    "sha256":  "f964a6d073d11bc991a4831c92bae1acfa2a7434811e68839c262919c3cc066e",
-    "size_bytes":  18203254,
+    "sha256":  "d6ff7aff50a14358dbe8dd6ef0b33eff91df55fb8156469766956f9a3239adcc",
+    "size_bytes":  18328521,
     "changelog":  [
                       "全新品牌升级为 Sonde，遵循 Apple Human Interface Guidelines 重构视觉与交互体系",
                       "新增「设置 → 个性主题」：内置 6 套 Apple 高级配色主题，支持自定义强调色（自动 WCAG 4.5:1+ 对比度校正）、圆角、毛玻璃与密度调节",
