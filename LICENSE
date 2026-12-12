@@ -1,0 +1,24 @@
+Sonde Software Distribution License
+Copyright (c) 2026 Sonde Studio (zhaoyan996rongjie-ship-it)
+
+1. Free Use & Distribution
+   Permission is hereby granted, free of charge, to any person obtaining a copy
+   of the compiled Sonde executable ("Software") and accompanying documentation
+   from the official GitHub repository to use the Software for personal,
+   educational, or internal business hardware diagnostics and system maintenance.
+
+2. Restrictions
+   - You may not decompile, reverse engineer, disassemble, tamper with the
+     integrity verification, or attempt to extract protected internal assets of
+     the Software.
+   - You may not repackage, resell, or redistribute modified versions of the
+     Software under the "Sonde" name without prior written permission.
+   - Official redistribution links should point directly to the official GitHub
+     Releases page to ensure SHA-256 integrity and authentic updates.
+
+3. Disclaimer of Warranty
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY ARISING FROM THE USE OF THE SOFTWARE OR SYSTEM CLEANUP OPERATIONS.

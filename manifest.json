@@ -1,0 +1,17 @@
+{
+    "name":  "Sonde",
+    "version":  "3.0.0",
+    "released_at":  "2026-12-13",
+    "title":  "Sonde v3.0.0 · 精密硬件洞察中心正式版",
+    "mandatory":  false,
+    "download_url":  "https://github.com/zhaoyan996rongjie-ship-it/Sonde/releases/download/v3.0.0/Sonde.exe",
+    "sha256":  "f964a6d073d11bc991a4831c92bae1acfa2a7434811e68839c262919c3cc066e",
+    "size_bytes":  18203254,
+    "changelog":  [
+                      "全新品牌升级为 Sonde，遵循 Apple Human Interface Guidelines 重构视觉与交互体系",
+                      "新增「设置 → 个性主题」：内置 6 套 Apple 高级配色主题，支持自定义强调色（自动 WCAG 4.5:1+ 对比度校正）、圆角、毛玻璃与密度调节",
+                      "新增「设置 → 软件更新」：支持后台静默检测、概览与侧栏温和提醒、更新日志展示、流式下载、SHA-256 强制校验与安全热替换自重启",
+                      "提供全维度硬件实时监测、分网卡实时网速波形与 Wi-Fi 深度档案、12 大类磁盘空间分类分析及程序归属/删除影响智能识别清理",
+                      "发布包采用 Cython + MSVC 原生机器码编译与 HMAC-SHA256 加密资源内存托管，自带 UAC 管理员权限与 PerMonitorV2 高清渲染"
+                  ]
+}
