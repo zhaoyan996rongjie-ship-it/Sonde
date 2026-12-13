@@ -13,7 +13,7 @@
 [![Design](https://img.shields.io/badge/Design-Apple%20HIG%20%26%20WCAG%20AA-1c1c1e?style=flat-square)](#-视觉美学与个性主题)
 [![Privacy](https://img.shields.io/badge/%E9%9A%90%E7%A7%81-%E9%9B%B6%E9%81%A5%E6%B5%8B%20%E2%80%A2%20%E6%9C%AC%E5%9C%B0%E6%A3%80%E6%B5%8B-34c759?style=flat-square)](#-安全与隐私承诺)
 
-[**直接下载 Sonde.exe (v4.0.0 单文件)**](https://github.com/zhaoyan996rongjie-ship-it/Sonde/releases/latest/download/Sonde.exe) · [**下载绿色便携压缩包 (.zip)**](https://github.com/zhaoyan996rongjie-ship-it/Sonde/releases/download/v4.0.0/Sonde-v4.0.0-win64-portable.zip) · [更新日志](./CHANGELOG.md) · [问题反馈](https://github.com/zhaoyan996rongjie-ship-it/Sonde/issues)
+[**直接下载 Sonde.exe (v4.0.1 单文件)**](https://github.com/zhaoyan996rongjie-ship-it/Sonde/releases/latest/download/Sonde.exe) · [**下载绿色便携压缩包 (.zip)**](https://github.com/zhaoyan996rongjie-ship-it/Sonde/releases/download/v4.0.1/Sonde-v4.0.1-win64-portable.zip) · [更新日志](./CHANGELOG.md) · [问题反馈](https://github.com/zhaoyan996rongjie-ship-it/Sonde/issues)
 
 </div>
 
@@ -123,20 +123,20 @@
 ### 下载与使用
 1. 前往 [**Releases 页面**](https://github.com/zhaoyan996rongjie-ship-it/Sonde/releases/latest) 的 **Assets** 区域下载以下任一成品：
    - **`Sonde.exe`**（独立单文件，下载即用）
-   - **`Sonde-v4.0.0-win64-portable.zip`**（绿色便携压缩包，解压后包含 `Sonde.exe` 与 `使用说明.txt`）
+   - **`Sonde-v4.0.1-win64-portable.zip`**（绿色便携压缩包，解压后包含 `Sonde.exe` 与 `使用说明.txt`）
    > **提示**：请勿下载下方 GitHub 自动生成的 `Source code (zip)` / `Source code (tar.gz)`，系统源码包内仅含仓库文档与截图，不包含 `.exe` 程序。
 2. 双击运行 `Sonde.exe`，并在 Windows UAC 提示中允许设备管理员权限（用于读取底层 NVMe SMART、WMI、Minidump 蓝屏记录、声卡与网卡硬件状态）。
 3. 按 `Ctrl + ,` 可快速打开「设置」切换 Apple 主题、开启桌面 Mini HUD 悬浮监控胶囊或自定义温控预警阈值。
 
 ---
 
-## 版本校验（v4.0.0）
+## 版本校验（v4.0.1）
 
 | 文件名 | 说明 | 文件大小 | SHA-256 |
 | :--- | :--- | :--- | :--- |
-| **`Sonde.exe`** | 独立单文件可执行程序 | `18.03 MB`（`18,902,955 bytes`） | `76b2bf168a3823550a87a4083f64ce50fd524cfe107af72d8ad1039bc926b6b0` |
-| **`Sonde-v4.0.0-win64-portable.zip`** | 绿色便携压缩包（含程序与说明） | `17.70 MB`（`18,563,231 bytes`） | `4aaa63927a77757796bbcf87b18121e404fc0b88a1f50c392c88828b7e7c5b58` |
-| **`manifest.json`** | 远程自动更新清单 | `1.69 KB` | https://github.com/zhaoyan996rongjie-ship-it/Sonde/releases/latest/download/manifest.json |
+| **`Sonde.exe`** | 独立单文件可执行程序 | `18.05 MB`（`18,927,854 bytes`） | `b27004ecb477fdb8b9214ec5fcd0532d6f0907f8449c999b0324f3844dc6e9ca` |
+| **`Sonde-v4.0.1-win64-portable.zip`** | 绿色便携压缩包（含程序与说明） | `17.71 MB`（`18,574,473 bytes`） | `9d8cb734f9b4f381b2dfa0f6ea37ff5ba32076253149dd1b9d3ef364c4ae2dc9` |
+| **`manifest.json`** | 远程自动更新清单 | `1.23 KB` | https://github.com/zhaoyan996rongjie-ship-it/Sonde/releases/latest/download/manifest.json |
 
 在 PowerShell 中可使用以下命令核验下载文件的完整性：
 

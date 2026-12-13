@@ -1,18 +1,16 @@
 {
     "name":  "Sonde",
-    "version":  "4.0.0",
+    "version":  "4.0.1",
     "released_at":  "2026-12-13",
-    "title":  "Sonde v4.0.0 · 全能旗舰版（蓝屏溯源、验机实测、悬浮胶囊与空间进阶）",
+    "title":  "Sonde v4.0.1 · Mini HUD 原生重构与热修复版",
     "mandatory":  false,
-    "download_url":  "https://github.com/zhaoyan996rongjie-ship-it/Sonde/releases/download/v4.0.0/Sonde.exe",
-    "sha256":  "76b2bf168a3823550a87a4083f64ce50fd524cfe107af72d8ad1039bc926b6b0",
-    "size_bytes":  18902955,
+    "download_url":  "https://github.com/zhaoyan996rongjie-ship-it/Sonde/releases/download/v4.0.1/Sonde.exe",
+    "sha256":  "b27004ecb477fdb8b9214ec5fcd0532d6f0907f8449c999b0324f3844dc6e9ca",
+    "size_bytes":  18927854,
     "changelog":  [
-                      "新增「蓝屏与硬件暗病溯源」：精准解析 Minidump 转储、BugCheck 停机码中文诊断、WHEA 底层硬件纠错告警、Kernel-Power 41 与显卡 TDR 4101 重置",
-                      "新增「一键验机报告」与「硬件配置名片分享图」：汇总系统安装时间、SSD 通电/磨损、电池损耗、EDID 出厂周次与崩溃史，支持一键导出自动脱敏 Apple 风格高清配置长图 PNG",
-                      "新增「屏幕坏点 / 高刷 / 键盘全键无冲实测套件」及「蓝牙外设实时电量与 USB 端口速率拓扑」",
-                      "新增「性能与启动」独立视图：提供 Top 高耗资源进程管家（带系统核心进程保护）与 Windows 任务管理器互通的开机启动项体检（StartupApproved 无损启停）",
-                      "升级「磁盘分析与清理」：新增三段式零误判「重复大文件极速去重」与「磁盘目录历史快照增长对比」",
-                      "新增「系统托盘驻留」、「Apple 风格迷你悬浮监控胶囊（Mini HUD，支持置顶、选指标、点击穿透与主题同步）」与「自定义温度/内存/空间阈值桌面预警」"
+                      "重构桌面迷你悬浮监控胶囊（Mini HUD）为纯原生 WinForms + GDI+ 抗锯齿自绘引擎，彻底解决双 WebView2 初始化冲突与透明空白边框问题，后台零额外浏览器内存开销",
+                      "支持按自选指标数量（1~4 项）自动调节精致圆角胶囊宽度，高分屏 PerMonitorV2 锐利渲染，常规态与点击穿透态均 100% 清晰可见",
+                      "修复 Mini HUD 实时下行网速字段映射问题，全面同步 6 套 Apple 主题色与深浅外观",
+                      "完整包含 v4.0.0 全部特性：蓝屏/WHEA 硬件暗病溯源、一键验机与自动脱敏配置名片、屏幕/键盘实测、蓝牙电量/USB 拓扑、进程与启动项管家、重复大文件去重与空间快照对比"
                   ]
 }
