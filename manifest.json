@@ -1,16 +1,15 @@
 {
     "name":  "Sonde",
-    "version":  "4.0.1",
+    "version":  "4.0.2",
     "released_at":  "2026-12-13",
-    "title":  "Sonde v4.0.1 · Mini HUD 原生重构与热修复版",
+    "title":  "Sonde v4.0.2 · 任务栏原生收回修复与 Apple 风格丝滑开机动画",
     "mandatory":  false,
-    "download_url":  "https://github.com/zhaoyan996rongjie-ship-it/Sonde/releases/download/v4.0.1/Sonde.exe",
-    "sha256":  "b27004ecb477fdb8b9214ec5fcd0532d6f0907f8449c999b0324f3844dc6e9ca",
-    "size_bytes":  18927854,
+    "download_url":  "https://github.com/zhaoyan996rongjie-ship-it/Sonde/releases/download/v4.0.2/Sonde.exe",
+    "sha256":  "5958506a2e522aa32731f58cbfe81c1bb68225496b891dcbfa9364588964b006",
+    "size_bytes":  18930463,
     "changelog":  [
-                      "重构桌面迷你悬浮监控胶囊（Mini HUD）为纯原生 WinForms + GDI+ 抗锯齿自绘引擎，彻底解决双 WebView2 初始化冲突与透明空白边框问题，后台零额外浏览器内存开销",
-                      "支持按自选指标数量（1~4 项）自动调节精致圆角胶囊宽度，高分屏 PerMonitorV2 锐利渲染，常规态与点击穿透态均 100% 清晰可见",
-                      "修复 Mini HUD 实时下行网速字段映射问题，全面同步 6 套 Apple 主题色与深浅外观",
-                      "完整包含 v4.0.0 全部特性：蓝屏/WHEA 硬件暗病溯源、一键验机与自动脱敏配置名片、屏幕/键盘实测、蓝牙电量/USB 拓扑、进程与启动项管家、重复大文件去重与空间快照对比"
+                      "修复点击 Windows 任务栏 Sonde 图标无法最小化收回的问题：为无边框融合主窗口补回 WS_MINIMIZEBOX 与 WS_SYSMENU 样式位，同时保留纯净无边框与 1px 主题细边框，支持任务栏点击最小化/还原、原生 Win11 动效与系统右键菜单",
+                      "新增 Apple Design 风格极简丝滑开机动画：以光学探针双环脉冲、无背景蓝紫流体图标柔焦浮现与液态流光进度丝自然衔接首帧真实硬件采样，支持点击/Esc 瞬间跳过、系统减弱动态适配以及设置页「软件开机动画」开关与一键预览",
+                      "保留 v4.0.1 纯原生 WinForms + GDI+ 抗锯齿 Mini HUD 悬浮监控胶囊及 v4.0.0 全套硬件检测、蓝屏溯源、一键验机与磁盘去重功能"
                   ]
 }
