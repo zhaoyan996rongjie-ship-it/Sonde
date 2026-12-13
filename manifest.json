@@ -1,17 +1,17 @@
 {
     "name":  "Sonde",
-    "version":  "3.0.0",
+    "version":  "3.1.0",
     "released_at":  "2026-12-13",
-    "title":  "Sonde v3.0.0 · 精密硬件洞察中心正式版",
+    "title":  "Sonde v3.1.0 · 网卡与声卡深度诊断与一体化融合窗口",
     "mandatory":  false,
-    "download_url":  "https://github.com/zhaoyan996rongjie-ship-it/Sonde/releases/download/v3.0.0/Sonde.exe",
-    "sha256":  "2e68c9bd061744c522e5c876b4ab888f16337e8e8df8071774585e6caa25e972",
-    "size_bytes":  18420230,
+    "download_url":  "https://github.com/zhaoyan996rongjie-ship-it/Sonde/releases/download/v3.1.0/Sonde.exe",
+    "sha256":  "5a6a57b9569f55bd92a6810d9ec4068ff1f6c0d08ea22c87b780ea01a17d52eb",
+    "size_bytes":  18549187,
     "changelog":  [
-                      "全新品牌升级为 Sonde，遵循 Apple Human Interface Guidelines 重构视觉与交互体系",
-                      "新增「设置 → 个性主题」：内置 6 套 Apple 高级配色主题，支持自定义强调色（自动 WCAG 4.5:1+ 对比度校正）、圆角、毛玻璃与密度调节",
-                      "新增「设置 → 软件更新」：支持后台静默检测、概览与侧栏温和提醒、更新日志展示、流式下载、SHA-256 强制校验与安全热替换自重启",
-                      "提供全维度硬件实时监测、分网卡实时网速波形与 Wi-Fi 深度档案、12 大类磁盘空间分类分析及程序归属/删除影响智能识别清理",
-                      "发布包采用 Cython + MSVC 原生机器码编译与 HMAC-SHA256 加密资源内存托管，自带 UAC 管理员权限与 PerMonitorV2 高清渲染"
+                      "新增「声卡与音频」独立硬件检测视图：支持板载/HDMI/USB/虚拟声卡驱动签名与错误码检查、输出/输入音频端点在线监控、核心音频服务检测与左右声道柔和试音自检",
+                      "新增「网卡硬件状态与异常分析」模块：支持设备管理器错误码中文诊断、PCI/USB 硬件标识、驱动版本/日期/签名核验、千兆/2.5G 降速预警、收发错包/丢包与近 7 天网卡系统事件分析",
+                      "将网卡与声卡硬件健康异常分析正式并入综合健康评分与离线 HTML/JSON 硬件体检报告",
+                      "全新一体化无边框融合窗口：移除传统系统标题栏，接入 Windows 11 原生圆角、柔和阴影、Aero Snap 分屏及 1px 主题实时同步边框",
+                      "全新 Apple 极简无背景纯图形流体图标（标准 Win32 DIB 混合帧 ICO + 自动刷新系统图标缓存）"
                   ]
 }

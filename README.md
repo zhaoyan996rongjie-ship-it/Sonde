@@ -13,7 +13,7 @@
 [![Design](https://img.shields.io/badge/Design-Apple%20HIG%20%26%20WCAG%20AA-1c1c1e?style=flat-square)](#-视觉美学与个性主题)
 [![Privacy](https://img.shields.io/badge/%E9%9A%90%E7%A7%81-%E9%9B%B6%E9%81%A5%E6%B5%8B%20%E2%80%A2%20%E6%9C%AC%E5%9C%B0%E6%A3%80%E6%B5%8B-34c759?style=flat-square)](#-安全与隐私承诺)
 
-[**立即下载 Sonde v3.0.0 (Windows x64 独立版)**](https://github.com/zhaoyan996rongjie-ship-it/Sonde/releases/latest/download/Sonde.exe) · [更新日志](./CHANGELOG.md) · [问题反馈](https://github.com/zhaoyan996rongjie-ship-it/Sonde/issues)
+[**立即下载 Sonde v3.1.0 (Windows x64 独立版)**](https://github.com/zhaoyan996rongjie-ship-it/Sonde/releases/latest/download/Sonde.exe) · [更新日志](./CHANGELOG.md) · [问题反馈](https://github.com/zhaoyan996rongjie-ship-it/Sonde/issues)
 
 </div>
 
@@ -50,10 +50,22 @@
 - **分网卡 90 秒实时波形**：支持「全部网卡汇总」或按单一物理/虚拟网卡独立监测下行/上行实时速率曲线、本次峰值、开机累计流量以及零丢包/错包健康指标。
 - **Wi-Fi 无线连接档案**：实时解析当前连接 SSID、无线协议标准（如 Wi-Fi 6 / 6E）、频段（2.4 GHz / 5 GHz / 6 GHz）、信道、信号强度百分比与 dBm 估算。
 - **并行延迟诊断与联网进程**：一键并行测试路由器网关与多路公共 DNS 的平均延迟、抖动与丢包率，并实时列出活跃连接数与高活跃度联网进程。
+- **网卡硬件状态与异常分析（v3.1 新增）**：深度读取设备管理器错误码（Code 0/10/22/28/31/43 等中文诊断）、PCI/USB 硬件标识、驱动版本/日期/WHQL 签名状态，自动预警千兆/2.5G 网卡降速至百兆、收发错包丢包、核心网络服务异常及近 7 天网卡驱动事件日志。
 
 ---
 
-### 3. 12 大类磁盘空间分析与防误删智能清理
+### 3. 声卡与音频硬件状态检测及异常分析（v3.1 新增）
+<p align="center">
+  <img src="./docs/images/audio-diagnostics.png" alt="Sonde 声卡与音频硬件诊断" width="100%" />
+</p>
+
+- **全链路声卡与端点监测**：清晰区分物理声卡（板载 Realtek / NVIDIA HDMI / 英特尔智音 / USB 声卡）与虚拟声卡，实时列出全部音频输出（扬声器/耳机）与输入（麦克风）端点在线状态与问题码。
+- **智能异常诊断与服务守护**：自动核验驱动 WHQL 签名、设备管理器故障码、核心音频服务（`Audiosrv` / `AudioEndpointBuilder`）运行状态与近 7 天音频驱动告警日志，并同步纳入整机综合健康分与离线体检报告。
+- **安全左右声道试音自检**：内置柔和的 Web Audio 本地试音工具，支持一键验证左声道、右声道与双声道立体声实际发声链路。
+
+---
+
+### 4. 12 大类磁盘空间分析与防误删智能清理
 <p align="center">
   <img src="./docs/images/disk-analyzer.png" alt="Sonde 12 大类磁盘空间分析" width="100%" />
 </p>
@@ -64,7 +76,7 @@
 
 ---
 
-### 4. 视觉美学与个性主题
+### 5. 视觉美学与个性主题
 <p align="center">
   <img src="./docs/images/themes-midnight.png" alt="Sonde 个性主题系统" width="100%" />
 </p>
@@ -76,7 +88,7 @@
 
 ---
 
-### 5. 远程自动检测更新与安全热替换
+### 6. 远程自动检测更新与安全热替换
 <p align="center">
   <img src="./docs/images/remote-update.png" alt="Sonde 远程软件更新" width="100%" />
 </p>
@@ -100,14 +112,14 @@
 
 ---
 
-## 版本校验（v3.0.0）
+## 版本校验（v3.1.0）
 
 | 项目 | 数值 |
 | :--- | :--- |
-| **版本号** | `v3.0.0` |
+| **版本号** | `v3.1.0` |
 | **文件名** | `Sonde.exe` |
-| **文件大小** | `17.57 MB`（`18,420,230 bytes`） |
-| **SHA-256** | `2e68c9bd061744c522e5c876b4ab888f16337e8e8df8071774585e6caa25e972` |
+| **文件大小** | `17.69 MB`（`18,549,187 bytes`） |
+| **SHA-256** | `5a6a57b9569f55bd92a6810d9ec4068ff1f6c0d08ea22c87b780ea01a17d52eb` |
 | **远程更新清单** | `https://github.com/zhaoyan996rongjie-ship-it/Sonde/releases/latest/download/manifest.json` |
 
 在 PowerShell 中可使用以下命令核验下载文件的完整性：
