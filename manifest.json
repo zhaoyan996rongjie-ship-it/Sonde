@@ -1,17 +1,18 @@
 {
     "name":  "Sonde",
-    "version":  "3.1.0",
+    "version":  "4.0.0",
     "released_at":  "2026-12-13",
-    "title":  "Sonde v3.1.0 · 网卡与声卡深度诊断与一体化融合窗口",
+    "title":  "Sonde v4.0.0 · 全能旗舰版（蓝屏溯源、验机实测、悬浮胶囊与空间进阶）",
     "mandatory":  false,
-    "download_url":  "https://github.com/zhaoyan996rongjie-ship-it/Sonde/releases/download/v3.1.0/Sonde.exe",
-    "sha256":  "5a6a57b9569f55bd92a6810d9ec4068ff1f6c0d08ea22c87b780ea01a17d52eb",
-    "size_bytes":  18549187,
+    "download_url":  "https://github.com/zhaoyan996rongjie-ship-it/Sonde/releases/download/v4.0.0/Sonde.exe",
+    "sha256":  "76b2bf168a3823550a87a4083f64ce50fd524cfe107af72d8ad1039bc926b6b0",
+    "size_bytes":  18902955,
     "changelog":  [
-                      "新增「声卡与音频」独立硬件检测视图：支持板载/HDMI/USB/虚拟声卡驱动签名与错误码检查、输出/输入音频端点在线监控、核心音频服务检测与左右声道柔和试音自检",
-                      "新增「网卡硬件状态与异常分析」模块：支持设备管理器错误码中文诊断、PCI/USB 硬件标识、驱动版本/日期/签名核验、千兆/2.5G 降速预警、收发错包/丢包与近 7 天网卡系统事件分析",
-                      "将网卡与声卡硬件健康异常分析正式并入综合健康评分与离线 HTML/JSON 硬件体检报告",
-                      "全新一体化无边框融合窗口：移除传统系统标题栏，接入 Windows 11 原生圆角、柔和阴影、Aero Snap 分屏及 1px 主题实时同步边框",
-                      "全新 Apple 极简无背景纯图形流体图标（标准 Win32 DIB 混合帧 ICO + 自动刷新系统图标缓存）"
+                      "新增「蓝屏与硬件暗病溯源」：精准解析 Minidump 转储、BugCheck 停机码中文诊断、WHEA 底层硬件纠错告警、Kernel-Power 41 与显卡 TDR 4101 重置",
+                      "新增「一键验机报告」与「硬件配置名片分享图」：汇总系统安装时间、SSD 通电/磨损、电池损耗、EDID 出厂周次与崩溃史，支持一键导出自动脱敏 Apple 风格高清配置长图 PNG",
+                      "新增「屏幕坏点 / 高刷 / 键盘全键无冲实测套件」及「蓝牙外设实时电量与 USB 端口速率拓扑」",
+                      "新增「性能与启动」独立视图：提供 Top 高耗资源进程管家（带系统核心进程保护）与 Windows 任务管理器互通的开机启动项体检（StartupApproved 无损启停）",
+                      "升级「磁盘分析与清理」：新增三段式零误判「重复大文件极速去重」与「磁盘目录历史快照增长对比」",
+                      "新增「系统托盘驻留」、「Apple 风格迷你悬浮监控胶囊（Mini HUD，支持置顶、选指标、点击穿透与主题同步）」与「自定义温度/内存/空间阈值桌面预警」"
                   ]
 }
